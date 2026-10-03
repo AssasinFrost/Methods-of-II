@@ -1,0 +1,72 @@
+{
+  "ensembles": [
+    {
+      "kind": "normal",
+      "n": 2,
+      "count": 10000,
+      "mean_gap": 3.56124416734021,
+      "mean_s": 1.0000000000000007,
+      "variance": 0.2741897621639965,
+      "near_zero": 0.0074,
+      "zero_fraction": 0.0,
+      "ks": 0.0071457313696610125
+    },
+    {
+      "kind": "normal",
+      "n": 4,
+      "count": 10000,
+      "mean_gap": 2.378450923060157,
+      "mean_s": 1.000000000000001,
+      "variance": 0.28500396760531604,
+      "near_zero": 0.0097,
+      "zero_fraction": 0.0,
+      "ks": 0.009474147772003838
+    },
+    {
+      "kind": "normal",
+      "n": 16,
+      "count": 10000,
+      "mean_gap": 1.130574091694767,
+      "mean_s": 1.0000000000000022,
+      "variance": 0.28600129938094226,
+      "near_zero": 0.008,
+      "zero_fraction": 0.0,
+      "ks": 0.010779096329358195
+    },
+    {
+      "kind": "binary",
+      "n": 2,
+      "count": 10000,
+      "mean_gap": 3.4159890024451,
+      "mean_s": 1.000000000000084,
+      "variance": 0.3765040997211738,
+      "near_zero": 0.252,
+      "zero_fraction": 0.252,
+      "ks": 0.40735141198703684
+    },
+    {
+      "kind": "binary",
+      "n": 4,
+      "count": 10000,
+      "mean_gap": 2.5243402315742838,
+      "mean_s": 1.000000000000033,
+      "variance": 0.3534679542829371,
+      "near_zero": 0.1424,
+      "zero_fraction": 0.1424,
+      "ks": 0.1424
+    },
+    {
+      "kind": "binary",
+      "n": 16,
+      "count": 10000,
+      "mean_gap": 1.1767607041172214,
+      "mean_s": 0.9999999999999971,
+      "variance": 0.28551237485924635,
+      "near_zero": 0.0102,
+      "zero_fraction": 0.0,
+      "ks": 0.008547099662296262
+    }
+  ],
+  "verification_cases": 18,
+  "max_eigenvalue_error": 1.7763568394002505e-14
+}

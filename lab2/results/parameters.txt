@@ -1,0 +1,5 @@
+count=10000
+seed=20261002
+stream_seed=seed+kind_index*100+n
+symmetrization=A+A^T
+pair=lambda_(n/2+1)-lambda_(n/2)
