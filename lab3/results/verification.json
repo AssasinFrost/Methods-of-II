@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "reference": "NumPy SVD + SciPy distributions",
+  "rank": 25,
+  "max_absolute_differences": {
+    "beta": 2.0788926136106056e-14,
+    "standard_error": 4.9960036108132044e-15,
+    "t": 4.5574655160862676e-14,
+    "p_value": 3.352873534367973e-14,
+    "ci_lower": 1.7541523789077473e-14,
+    "ci_upper": 3.519406988061746e-14,
+    "residuals": 2.220446049250313e-14,
+    "fitted": 2.220446049250313e-14,
+    "gram_inverse": 1.1962653090336062e-14,
+    "leverage": 1.1368683772161603e-13
+  },
+  "max_abs_Xt_e": 4.801997431525684e-12,
+  "condition_raw": 2423.103423521337,
+  "csv_exports_verified": true,
+  "data_sha256": "d68c03c0b9af667a6110258eea963ad35bc48c4d7dc9bbdbc99434093815f2af"
+}

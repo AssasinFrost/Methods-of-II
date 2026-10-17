@@ -1,0 +1,345 @@
+{
+  "shapiro": {
+    "statistic": 0.9748776625726133,
+    "p_value": 0.10748150751634428,
+    "note": "Ориентировочно: МНК-остатки зависимы и имеют неодинаковые дисперсии."
+  },
+  "koenker_breusch_pagan": {
+    "statistic": 25.814108501568654,
+    "df": 24,
+    "p_value": 0.36266420210009875,
+    "note": "Асимптотический тест; мало наблюдений относительно числа признаков."
+  },
+  "reset": {
+    "f": 0.8030134240306812,
+    "df1": 2,
+    "df2": 55,
+    "p_value": 0.45315883656299444
+  },
+  "condition_standardized": 130.13521392581328,
+  "max_abs_residual": 1.9741325358117268,
+  "unit_leverage": [
+    "Benzaldehyde",
+    "Bromobenzene",
+    "Fosamprenavir"
+  ],
+  "hc3_available": false,
+  "loo_full_rank_available": false,
+  "cooks_threshold": 0.04878048780487805,
+  "cooks_flagged": [
+    {
+      "compound": "Acetohexamide",
+      "value": 0.05080231581682108
+    },
+    {
+      "compound": "Apricoxib",
+      "value": 0.10330686038363011
+    },
+    {
+      "compound": "Brinzolamide",
+      "value": 0.27247008851390364
+    },
+    {
+      "compound": "Butanedione",
+      "value": 0.06495581872851218
+    },
+    {
+      "compound": "Celecoxib",
+      "value": 0.07576350623756205
+    },
+    {
+      "compound": "DMSO",
+      "value": 0.052218157711442156
+    },
+    {
+      "compound": "Dronedarone",
+      "value": 0.10794446372496008
+    },
+    {
+      "compound": "Glycopyramide",
+      "value": 0.10937521868847085
+    },
+    {
+      "compound": "Ibutilide",
+      "value": 0.07125564873048412
+    },
+    {
+      "compound": "Paritaprevir",
+      "value": 0.09318204756151294
+    },
+    {
+      "compound": "Simeprevir",
+      "value": 0.07631789352888332
+    },
+    {
+      "compound": "Tipranavir",
+      "value": 0.06058749489393096
+    }
+  ],
+  "importance": [
+    {
+      "name": "RNH2",
+      "nonzero_count": 20,
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "standardized": 0.0444125509254307,
+      "vif": 5.41508361982737,
+      "marginal_r2": 0.10749667087757875,
+      "partial_r2": 0.0022433001316592978,
+      "unique_delta_r2": 0.00036425562709350306
+    },
+    {
+      "name": "R2NH",
+      "nonzero_count": 24,
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "standardized": 0.03607509499021719,
+      "vif": 7.026254905430835,
+      "marginal_r2": 0.062261635363426486,
+      "partial_r2": 0.0011419610569692463,
+      "unique_delta_r2": 0.00018522135847182065
+    },
+    {
+      "name": "R3N",
+      "nonzero_count": 11,
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "standardized": -0.05864233384823341,
+      "vif": 5.929152806712553,
+      "marginal_r2": 0.15132960098643616,
+      "partial_r2": 0.003567256179195392,
+      "unique_delta_r2": 0.0005800024778032984
+    },
+    {
+      "name": "ROPO3",
+      "nonzero_count": 1,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.07902356446084392,
+      "vif": 2.494938609473716,
+      "marginal_r2": 0.001992580460262188,
+      "partial_r2": 0.015214285654951785,
+      "unique_delta_r2": 0.002502956872920581
+    },
+    {
+      "name": "ROH",
+      "nonzero_count": 11,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.01147510710293663,
+      "vif": 3.1883977229555245,
+      "marginal_r2": 0.028457294733177,
+      "partial_r2": 0.0002548512511828575,
+      "unique_delta_r2": 4.129913971391438e-05
+    },
+    {
+      "name": "RCHO",
+      "nonzero_count": 1,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.0037650183450732657,
+      "vif": 1.1147506542687524,
+      "marginal_r2": 3.138027013043471e-05,
+      "partial_r2": 7.848358462339338e-05,
+      "unique_delta_r2": 1.2716173867632219e-05
+    },
+    {
+      "name": "RCOR",
+      "nonzero_count": 6,
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "standardized": -0.10817908920807419,
+      "vif": 1.7248180739265127,
+      "marginal_r2": 0.002317088532861562,
+      "partial_r2": 0.0401959577563509,
+      "unique_delta_r2": 0.00678489837206279
+    },
+    {
+      "name": "RCOOH",
+      "nonzero_count": 5,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.1356009965931907,
+      "vif": 1.8934743443925073,
+      "marginal_r2": 0.004996824982280321,
+      "partial_r2": 0.05655111507615972,
+      "unique_delta_r2": 0.009711053298145374
+    },
+    {
+      "name": "RCOOR",
+      "nonzero_count": 4,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.03324936111091995,
+      "vif": 4.061941911067564,
+      "marginal_r2": 0.06103746344532924,
+      "partial_r2": 0.0016771055320293983,
+      "unique_delta_r2": 0.0002721653924375798
+    },
+    {
+      "name": "ROR",
+      "nonzero_count": 28,
+      "minimum": 0.0,
+      "maximum": 3.0,
+      "standardized": -0.12661510012742674,
+      "vif": 2.579640407058114,
+      "marginal_r2": 0.03092451115365998,
+      "partial_r2": 0.036942027303126804,
+      "unique_delta_r2": 0.006214580736297619
+    },
+    {
+      "name": "RSO2NR",
+      "nonzero_count": 50,
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "standardized": 0.17655945810036613,
+      "vif": 21.681971914572472,
+      "marginal_r2": 0.02960858451546525,
+      "partial_r2": 0.0087963509591951,
+      "unique_delta_r2": 0.0014377494061664831
+    },
+    {
+      "name": "RSR",
+      "nonzero_count": 10,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.27149126853418304,
+      "vif": 9.101110080765839,
+      "marginal_r2": 0.003136200109261771,
+      "partial_r2": 0.0476090051125823,
+      "unique_delta_r2": 0.008098738311722252
+    },
+    {
+      "name": "RF",
+      "nonzero_count": 3,
+      "minimum": 0.0,
+      "maximum": 3.0,
+      "standardized": 0.11396109643727423,
+      "vif": 2.0996020266773114,
+      "marginal_r2": 0.13393989877551077,
+      "partial_r2": 0.036775634470991275,
+      "unique_delta_r2": 0.006185520558740495
+    },
+    {
+      "name": "RCl",
+      "nonzero_count": 10,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.19654264136115052,
+      "vif": 3.777193836434301,
+      "marginal_r2": 0.006107630981083135,
+      "partial_r2": 0.059376756478246806,
+      "unique_delta_r2": 0.010226906943617145
+    },
+    {
+      "name": "RBr",
+      "nonzero_count": 1,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.12107378467865494,
+      "vif": 1.5383727248815708,
+      "marginal_r2": 0.009952641503092467,
+      "partial_r2": 0.05554879591740895,
+      "unique_delta_r2": 0.009528809955689891
+    },
+    {
+      "name": "RSO2R",
+      "nonzero_count": 2,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "standardized": 0.06352595528862821,
+      "vif": 2.3777517094192318,
+      "marginal_r2": 2.749221856192261e-07,
+      "partial_r2": 0.010367317417193834,
+      "unique_delta_r2": 0.0016972112686729924
+    },
+    {
+      "name": "C",
+      "nonzero_count": 82,
+      "minimum": 2.0,
+      "maximum": 40.0,
+      "standardized": 2.2624047733082895,
+      "vif": 746.5549810682721,
+      "marginal_r2": 0.5014997004307281,
+      "partial_r2": 0.04060080357719421,
+      "unique_delta_r2": 0.00685612645831379
+    },
+    {
+      "name": "RINGS",
+      "nonzero_count": 72,
+      "minimum": 0.0,
+      "maximum": 7.0,
+      "standardized": -0.3347362392834664,
+      "vif": 20.565957950854543,
+      "marginal_r2": 0.34339789434446666,
+      "partial_r2": 0.032534813924161216,
+      "unique_delta_r2": 0.005448243653779438
+    },
+    {
+      "name": "AROMATIC",
+      "nonzero_count": 70,
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "standardized": 0.12832499367196656,
+      "vif": 9.803358627723677,
+      "marginal_r2": 0.34291856681677724,
+      "partial_r2": 0.010261820083488532,
+      "unique_delta_r2": 0.0016797614599491537
+    },
+    {
+      "name": "HBA1",
+      "nonzero_count": 76,
+      "minimum": 0.0,
+      "maximum": 18.0,
+      "standardized": -1.0712271646255775,
+      "vif": 74.2428737196868,
+      "marginal_r2": 0.11196153351097504,
+      "partial_r2": 0.08709448781111277,
+      "unique_delta_r2": 0.015456401143150621
+    },
+    {
+      "name": "HBA2",
+      "nonzero_count": 78,
+      "minimum": 0.0,
+      "maximum": 14.0,
+      "standardized": 2.1586113126464705,
+      "vif": 232.68531929150686,
+      "marginal_r2": 0.1045314604106189,
+      "partial_r2": 0.11000759588448508,
+      "unique_delta_r2": 0.020025340718843522
+    },
+    {
+      "name": "HBD",
+      "nonzero_count": 60,
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "standardized": 0.025454876847797188,
+      "vif": 34.44843604548262,
+      "marginal_r2": 0.023226839308378766,
+      "partial_r2": 0.00011608564852574405,
+      "unique_delta_r2": 1.8809293823412624e-05
+    },
+    {
+      "name": "PSA",
+      "nonzero_count": 78,
+      "minimum": 0.0,
+      "maximum": 198.03,
+      "standardized": -1.7410273826164915,
+      "vif": 167.28277735943607,
+      "marginal_r2": 0.053618160041891585,
+      "partial_r2": 0.10059402819025902,
+      "unique_delta_r2": 0.018120074253115865
+    },
+    {
+      "name": "MR",
+      "nonzero_count": 82,
+      "minimum": 12.8898,
+      "maximum": 211.9556,
+      "standardized": -1.0065120707767863,
+      "vif": 1183.7916940203625,
+      "marginal_r2": 0.4112488377762052,
+      "partial_r2": 0.0052544967879459585,
+      "unique_delta_r2": 0.000855781092008531
+    }
+  ]
+}
