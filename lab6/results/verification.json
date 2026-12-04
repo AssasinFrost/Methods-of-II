@@ -1,0 +1,61 @@
+{
+  "finite_difference_max_abs_error": 1.2254020020918688e-10,
+  "convex_references": [
+    {
+      "model": "linear",
+      "lambda": 0.0,
+      "objective": 0.19986635693424945,
+      "parameters": {
+        "w1": 0.5222260699680324,
+        "b1": 0.8259500451387285
+      }
+    },
+    {
+      "model": "linear",
+      "lambda": 0.15,
+      "objective": 0.23935167503588878,
+      "parameters": {
+        "w1": 0.5040641767023266,
+        "b1": 0.8432189786522042
+      }
+    },
+    {
+      "model": "quadratic",
+      "lambda": 0.0,
+      "objective": 0.09088204152137545,
+      "parameters": {
+        "w1": -0.31814693453739074,
+        "w2": 1.1267914291839014,
+        "b1": 0.6491136157483708
+      }
+    },
+    {
+      "model": "quadratic",
+      "lambda": 0.15,
+      "objective": 0.21674380705956797,
+      "parameters": {
+        "w1": -0.11367540034485647,
+        "w2": 0.7125657295341532,
+        "b1": 0.7871776252943607
+      }
+    }
+  ],
+  "epochs": 1200,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "batch_sizes": [
+    2,
+    4,
+    6
+  ],
+  "initial_rates": {
+    "GD": 0.008,
+    "SGD": 0.006,
+    "Nesterov": 0.006,
+    "Adam": 0.015
+  },
+  "finite_difference_step": 1e-05
+}

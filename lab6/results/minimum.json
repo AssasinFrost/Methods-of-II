@@ -1,0 +1,24 @@
+{
+  "log_ratio_monotonicity_brackets": [
+    0.35,
+    0.4567664992270496,
+    0.6056318061586562,
+    0.65
+  ],
+  "f_prime_signs_at_brackets": [
+    -1,
+    1,
+    1,
+    1
+  ],
+  "interval": [
+    0.35,
+    0.65
+  ],
+  "z_golden": 0.38032152751886716,
+  "f": 0.3286036574691702,
+  "z_stationary": 0.3803215288239441,
+  "abs_z_difference": 1.3050769354094882e-09,
+  "contractions": 55,
+  "final_width": 9.611755835692293e-13
+}

@@ -27,14 +27,24 @@ func Solve(matrix [][]float64, tolerance float64, maxIterations int) (Result, er
 
 ## Запуск
 
+Из корня репозитория
+
+```bash
+go run ./lab1
+```
+
+Из папки `lab1`
+
 ```bash
 go run .
 ```
 
 ## Тесты
 
+Из корня репозитория
+
 ```bash
-go test ./...
+go test ./lab1/...
 ```
 
 Тесты проверяют:

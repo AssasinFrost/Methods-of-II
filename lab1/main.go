@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"jacobilab/jacobi"
+	"jacobilab/lab1/jacobi"
 )
 
 func main() {

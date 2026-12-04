@@ -1,0 +1,36 @@
+{
+  "observations": 82,
+  "descriptors": 24,
+  "logP_min": -1.8,
+  "logP_max": 6.9,
+  "logP_mean": 1.5602804878048782,
+  "logP_sd": 1.5923522811175452,
+  "distinct_descriptor_vectors": 78,
+  "groups_with_repeated_vectors": 3,
+  "rmse_lower_bound_on_full_data": 0.12373834838799416,
+  "seed": 2026,
+  "initial_learning_rate": 0.02,
+  "max_updates": 15000,
+  "gradient_tolerance": 0.002,
+  "decay_scale": 3000,
+  "test_observations_by_fold": [
+    19,
+    16,
+    16,
+    16,
+    15
+  ],
+  "ols_rank_full": 25,
+  "ols_ranks_by_fold": [
+    24,
+    25,
+    23,
+    25,
+    25
+  ],
+  "gradient_check_max_error": 3.345921179009892e-10,
+  "best_manual_by_oof_rmse": {
+    "method": "inverse",
+    "width": 32
+  }
+}
